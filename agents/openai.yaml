@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChildrenEnglishVideoCreation"
+  short_description: "将儿童英语绘本制作成保持原画风、自然动作与动态无声跟读的视频"
+  default_prompt: "使用 $children-english-video-creation，根据附件绘本制作儿童英语视频，保留原画风和角色设定，示范后继续动作并静音供孩子跟读。"
